@@ -12,6 +12,11 @@ En GitHub podéis encontrar la URL del repositorio haciendo click en el botón v
 
 #  Clonar por SSH:
 
+**Comando:**
+`git clone <ssh_uri>`
+
+En GitHub podéis encontrar la URL del repositorio haciendo click en el botón verde *Clone or download* y seleccionando la opción *Use SSH*.
+
 ## Generar clave SSH:
 
 Una clave SSH se compone de una clave pública y otra privada. Podemos acceder a máquinas en remoto a través de una conexión SSH, pero aquí utilizaremos estas conexiones para autenticarnos al clonar repositorios desde los servidores de Git. Cada usuario del sistema ha de generarse una, si no la tiene ya.
