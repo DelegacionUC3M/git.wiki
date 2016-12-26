@@ -2,6 +2,19 @@
 
 Aquí encontrarás información importante sobre el uso de Git.
 
+##  ¿Qué es Git?
+
+Git es un sistema de control de versiones **libre** y **distribuido**:
+
+- Libre: podemos saber cómo funciona por dentro, a partir de su código fuente.
+- Distribuido: puedes tener varias copias de tus recursos distribuidas en varios sitios de forma simultánea.
+
+##  Lo más básico
+
+* [Link al instalador de Git](https://git-scm.com/downloads)
+  **Nota:** Si usas Mac, puede que no notes nada, pero se estará instalando en tu PC.
+* [Configurar Git por primera vez](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)
+
 ##  Referencias interesantes
 
 * [Documentación oficial de Git](https://git-scm.com/documentation)
