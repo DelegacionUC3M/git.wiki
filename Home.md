@@ -12,6 +12,7 @@ Git es un sistema de control de versiones **libre** y **distribuido**:
 ##  Lo más básico
 
 * [Link al instalador de Git](https://git-scm.com/downloads)
+
   **Nota:** Si usas Mac, puede que no notes nada, pero se estará instalando en tu PC.
 * [Configurar Git por primera vez](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)
 * [Git Bash][bash]
@@ -22,5 +23,5 @@ Git es un sistema de control de versiones **libre** y **distribuido**:
 * [Documentación oficial de Git](https://git-scm.com/documentation)
 * [Git al Rescate - Axel Blanco (Jornadas GUL UC3M)](https://www.youtube.com/watch?v=zqe1gRCWs3o&index=8&list=PLLNvaWzBWm4YpZ2Zw6EEqzTiX72YXzhLw)
 
-[clone]:
+[clone]: https://github.com/DelegacionUC3M/git/wiki/Clonando-repositorios
 [bash]: https://github.com/DelegacionUC3M/git/wiki/Git-Bash
