@@ -1,6 +1,6 @@
 # ¿Qué es Git Bash?
 
-Bash es una terminal basada en comandos de Linux. Viene instalada por defecto al bajarse Git.
+Bash es una terminal por defecto de Linux. En Windows viene instalada por defecto al bajarse Git.
 
 ##  Windows:
 
@@ -8,4 +8,4 @@ Es fácil encontrar la terminal: `Programs > Git ` y selecciona *Git Bash* (tamb
 
 ##  Linux/Mac:
 
-Si abres cualquiera de las aplicaciones de terminal instaladas, estarás usando Bash.
+Si abres Terminal en Mac o el terminal por defecto de Linux, estarás usando Bash.
