@@ -15,7 +15,7 @@ En GitHub podéis encontrar la URL del repositorio haciendo click en el botón v
 **Comando:**
 `git clone <ssh_uri> <carpeta_local>`
 
-En GitHub podéis encontrar la URL del repositorio haciendo click en el botón verde *Clone or download* y seleccionando la opción *Use SSH*.
+En GitHub podéis encontrar la URI del repositorio haciendo click en el botón verde *Clone or download* y seleccionando la opción *Use SSH*.
 
 ## Generar clave SSH:
 
