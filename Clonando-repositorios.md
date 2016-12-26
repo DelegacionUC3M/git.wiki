@@ -13,7 +13,7 @@ En GitHub podéis encontrar la URL del repositorio haciendo click en el botón v
 #  Clonar por SSH:
 
 **Comando:**
-`git clone <ssh_uri>`
+`git clone <ssh_uri> <carpeta_local>`
 
 En GitHub podéis encontrar la URL del repositorio haciendo click en el botón verde *Clone or download* y seleccionando la opción *Use SSH*.
 
