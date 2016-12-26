@@ -12,7 +12,6 @@ Git es un sistema de control de versiones **libre** y **distribuido**:
 ##  Preparando el entorno de trabajo
 
 * [Link al instalador de Git](https://git-scm.com/downloads)
-  **Nota:** Si usas Mac, puede que no notes nada, pero se estará instalando en tu PC.
 * [Configurar Git por primera vez](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)
 
 ##  Referencias interesantes
