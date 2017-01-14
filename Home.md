@@ -16,7 +16,7 @@ Git es un sistema de control de versiones **libre** y **distribuido**:
   **Nota:** Si usas Mac, puede que no notes nada, pero se estará instalando en tu PC.
 * [Configurar Git por primera vez](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Configurando-Git-por-primera-vez)
 * [Git Bash][bash]
-* [Clonando repositorios][clone]
+* [Clonando repositorios: git clone][clone]
 * [Ayuda de Git](https://git-scm.com/book/es/v1/Empezando-Obteniendo-ayuda)
 * [Guardando cambios: git status, add, commit y diff](https://git-scm.com/book/es/v1/Fundamentos-de-Git-Guardando-cambios-en-el-repositorio)
 * [Viendo el histórico de confirmaciones: git log](https://git-scm.com/book/es/v1/Fundamentos-de-Git-Viendo-el-hist%C3%B3rico-de-confirmaciones)
