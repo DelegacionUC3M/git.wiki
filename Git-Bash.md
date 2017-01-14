@@ -1,6 +1,6 @@
 # ¿Qué es Git Bash?
 
-Bash es la terminal por defecto de Linux. La utilizaremos para ejecutar distintos comandos.
+Bash es la terminal por defecto de Linux. La utilizaremos para ejecutar distintos comandos:
 
 [Comandos de Bash](http://www.isical.ac.in/~pdslab/2016/lectures/bash_cheat_sheet.pdf)
 
